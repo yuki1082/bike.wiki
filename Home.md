@@ -44,8 +44,71 @@
 
 </table>
 ## Resourceのネスト
-`resources :members do 
-`
+> Resourceのネスト方法  
 
+```ruby
+resources :members do  
+  resouces :entries  
+ end  
+```
+<table>
+    <tr>
+        <td>アクション</td>
+        <td>パスを返すメソッド</td>
+        <td>戻り値の例</td>
+    </tr>
+    <tr>
+        <td>index</td>
+        <td>members_path</td>
+        <td>/members</td>
+    </tr>
+    <tr>
+        <td>show</td>
+        <td>member_path(member)</td>
+        <td>/members/123</td>
+    </tr>    
+　　　<tr>
+        <td>new</td>
+        <td>new_member_path</td>
+        <td>/members/new</td>
+    </tr>
+　　　<tr>
+        <td>edit</td>
+        <td>edit_member_path(member)</td>
+        <td>/members/123/edit</td>
+    </tr>
+　　　<tr>
+        <td>create</td>
+        <td>members_path</td>
+        <td>/members</td>
+    </tr>
+　　　<tr>
+        <td>update</td>
+        <td>member_path(member)</td>
+        <td>members/123</td>
+    </tr>
+　　　<tr>
+        <td>destroy</td>
+        <td>member_path(member)</td>
+        <td>members/123</td>
+    </tr>
+</table>
+<br>
+
+>  単数リソース
+
+自分のアカウント情報を扱う場合。アプリケーションの中で自分のアカウント情報は1つしかないはず<br>
+この様な情報は単数リソースとして扱う。　
+```ruby
+resource :account
+```
+| アクション      | パス           | パスを返すメソッド  |
+| ------------- |----------------|------------------|
+| show          | /account       | account_path     |
+| new           | /account/new   | new_account_path |
+| edit          | /account/new   | edit_account_path |
+| create        | /account/      | account_path     |
+| update        | /account/      | account_path     |
+| destroy       | /account/      | account_path     |
 
 ## Session関連
