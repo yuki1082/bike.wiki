@@ -5,6 +5,7 @@
 * http://techracho.bpsinc.jp/hachi8833/2014_08_10/18726
 * http://www.atmarkit.co.jp/ait/subtop/coding/rails/
 * http://ruby.studio-kingdom.com/rails/guides/association_basics
+
 ## Routing(モデル名をmemberとした場合)
 <table>
     <tr>
