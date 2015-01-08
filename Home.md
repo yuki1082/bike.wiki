@@ -1,4 +1,8 @@
 # Railsメモ
+## Raisl参考
+* http://usagee.co.jp/
+* http://railsdoc.com/active_support
+
 ## Routing(モデル名をmemberとした場合)
 <table>
     <tr>
