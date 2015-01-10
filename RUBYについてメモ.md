@@ -13,7 +13,7 @@
     * gemsetを作る
       `rvm gemset create rails32  # rails3.2用のgemsetを作る  
        rvm gemset create rails40  #rails4.0用のgemsetを作る  
-       rvm 1.9.3@rails32 # `
+       rvm 1.9.3@rails32 # `  
     * gemsetの使い分け
   `
   `
