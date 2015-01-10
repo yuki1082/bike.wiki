@@ -1,3 +1,9 @@
+# Railsの前に・・・
+## Ubuntu12.04をインストールする。日本語のkeyboard設定は下記ページを参照
+`http://www.mazn.net/blog/2014/07/06/1356.html`
+## RVMでRubyとGemのバージョンを管理する
+
+## SublimeText2のインストール
 # Railsメモ
 ## Raisl参考
 * http://usagee.co.jp/
