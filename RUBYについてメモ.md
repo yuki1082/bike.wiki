@@ -14,8 +14,8 @@
     rvm gemset create rails32  # rails3.2用のgemsetを作る  
     rvm gemset create rails40  # rails4.0用のgemsetを作る   
     * gemsetの使い分け
-    rvm 1.9.3@rails32  # rails3.2というgemsetを使用  
-    rvm 1.9.3@rails40  # rails4.0というgemsetを使用  
-* Railsインストール 
+    rvm 1.9.3@rails32  # rails3.2というgemsetを使用    
+    rvm 1.9.3@rails40  # rails4.0というgemsetを使用   
+* Railsインストール   
     gem install rails --version "=3.0.10"    #rails3.0.10を指定  
     gem install rails --version "~>3.0.0"    #rails3.0.x系の最新バージョンを指定  
