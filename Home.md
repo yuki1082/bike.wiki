@@ -5,10 +5,9 @@
 # Railsメモ
 ## 環境セットアップ
 * Ubuntu 12.04 LTSインストール(日本語の設定とか色々な異は)  
-　** http://walts.xii.jp/psp/blog/archives/436
-　** http://www.mazn.net/blog/2014/07/06/1356.html
-
-## Raisl参考
+　* http://walts.xii.jp/psp/blog/archives/436
+　* http://www.mazn.net/blog/2014/07/06/1356.html
+## Rails参考
 * http://usagee.co.jp/
 * http://railsdoc.com/active_support
 * http://techracho.bpsinc.jp/hachi8833/2014_08_10/18726
