@@ -4,9 +4,12 @@
 ## SublimeText2のインストール
 # Railsメモ
 ## 環境セットアップ
-* Ubuntu 12.04 LTSインストール(日本語の設定とか色々な異は)
+* Ubuntu 12.04 LTSインストール(日本語の設定とか色々な異はことは下記参照)
   * http://walts.xii.jp/psp/blog/archives/436
   * http://www.mazn.net/blog/2014/07/06/1356.html
+* RVM、RUBY、RAILSインストール
+* SublimeText2　インストール
+
 ## Rails参考
 * http://usagee.co.jp/
 * http://railsdoc.com/active_support
