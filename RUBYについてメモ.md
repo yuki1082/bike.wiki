@@ -8,10 +8,10 @@
 　* rvm list knownでインストール可能なバージョンを調べる
 　* rvm install 1.9.3とか
 * Gemの管理
-  * global意外のgemsetを持ちたいとき(railsの時とか)。rubyとrailsのバージョンを組み合わせた
+  * global意外のgemsetを持ちたいとき(railsの時とか)。rubyとrailsのバージョンを組み合わせたい
   * ruby1.9.3でrails3.2系と4.0系を使いたい
     * gemsetを作る`rvm gemset create rails32  # rails3.2用のgemsetを作る  
-    * rvm gemset create rails40  #rails4.0用のgemsetを作る
+    * rvm gemset create rails40  #rails4.0用のgemsetを作る　　
 　`    あああ  `
     * gemsetの使い分け
   `
