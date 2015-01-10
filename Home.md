@@ -1,10 +1,9 @@
-
 ## Ubuntu12.04をインストールする。日本語のkeyboard設定は下記ページを参照
 `http://www.mazn.net/blog/2014/07/06/1356.html`
 ## RVMでRubyとGemのバージョンを管理する
 ## SublimeText2のインストール
 # Railsメモ
-##環境セットアップ
+## 環境セットアップ
 * Ubuntu 12.04 LTSインストール(日本語の設定とか色々な異は)　
 ** http://walts.xii.jp/psp/blog/archives/436
 ** http://www.mazn.net/blog/2014/07/06/1356.html
