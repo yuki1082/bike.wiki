@@ -20,7 +20,7 @@
 　　```ruby
     rvm gemset create rails32  # rails3.2用のgemsetを作る  
     rvm gemset create rails40  # rails4.0用のgemsetを作る   
-    ```
+    ```  
     * gemsetの使い分け  
     rvm 1.9.3@rails32  # rails3.2というgemsetを使用    
     rvm 1.9.3@rails40  # rails4.0というgemsetを使用   
