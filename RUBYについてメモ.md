@@ -6,7 +6,7 @@
    35  sudo apt-get -y install patch gawk g++ gcc make libc6-dev libreadline6-dev zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 autoconf libgdbm-dev libncurses5-dev automake libtool bison pkg-config libffi-dev
   
   * 適当にググって入れる。色々エラーメッセージ見たいのが出るが、言われたとおりやればインストールできるはず
-  * bashrcに下記を書いて、sourceする
+  * bashrcに下記を書いて、sourceする  
     if [[ -s $HOME/.rvm/scripts/rvm ]]; then  
     source $HOME/.rvm/scripts/rvm  
     fi  
