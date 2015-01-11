@@ -24,14 +24,14 @@
     rvm 1.9.3@rails40  # rails4.0というgemsetを使用   
   * Gem切り替え  
 
-| Left align | Right align | Center align |
-|:-----------|------------:|:------------:|
-| This       |        This |     This     |
-| column     |      column |    column    |
-| will       |        will |     will     |
-| be         |          be |      be      |
-| left       |       right |    center    |
-| aligned    |     aligned |   aligned    |
+    | Left align | Right align | Center align |
+    |:-----------|------------:|:------------:|
+    | This       |        This |     This     |
+    | column     |      column |    column    |
+    | will       |        will |     will     |
+    | be         |          be |      be      |
+    | left       |       right |    center    |
+    | aligned    |     aligned |   aligned    |
 
 * Railsインストール   
     gem install rails --version "=3.0.10"    #rails3.0.10を指定  
