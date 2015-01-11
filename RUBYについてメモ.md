@@ -23,9 +23,9 @@
     rvm 1.9.3@rails32  # rails3.2というgemsetを使用    
     rvm 1.9.3@rails40  # rails4.0というgemsetを使用   
   * Gem切り替え  
-|gemset|操作|
-|:-------:|:------:|
-| rvm     | hogehoge |
+|gemset|操作| 
+|:-------:|:------:| 
+| rvm     | hogehoge | 
   
 
 * Railsインストール   
