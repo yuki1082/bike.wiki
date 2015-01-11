@@ -26,7 +26,14 @@
 | gemset | 操作 |   
 |:-------:|:------:|   
 |  rvm | hogehoge |   
-  
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       |        This |     This     |
+| column     |      column |    column    |
+| will       |        will |     will     |
+| be         |          be |      be      |
+| left       |       right |    center    |
+| aligned    |     aligned |   aligned    |
 
 * Railsインストール   
     gem install rails --version "=3.0.10"    #rails3.0.10を指定  
