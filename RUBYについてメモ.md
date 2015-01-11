@@ -25,7 +25,9 @@
   * Gem切り替え  
    | RVMコマンド |操作  |
    |----------- |----- |
-   | RVM | hoge |
+   | RVM | hoge |----|  
+
+
 
 * Railsインストール   
     gem install rails --version "=3.0.10"    #rails3.0.10を指定  
