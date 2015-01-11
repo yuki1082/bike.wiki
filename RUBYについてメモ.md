@@ -7,7 +7,7 @@
   
   * 適当にググって入れる。色々エラーメッセージ見たいのが出るが、言われたとおりやればインストールできるはず
   * bashrcに下記を書いて、sourceする  
-    ```bash
+    ```shell
     if [[ -s $HOME/.rvm/scripts/rvm ]]; then  
     source $HOME/.rvm/scripts/rvm  
     fi  
