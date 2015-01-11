@@ -2,6 +2,9 @@
 * RVMをインストール　
   * sudo apt-get install curl
   * sudo apt-get install git  
+  * apt-get -y install patch gawk g++ gcc make libc6-dev libreadline6-dev zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 autoconf libgdbm-dev libncurses5-dev automake libtool bison pkg-config libffi-dev
+   35  sudo apt-get -y install patch gawk g++ gcc make libc6-dev libreadline6-dev zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 autoconf libgdbm-dev libncurses5-dev automake libtool bison pkg-config libffi-dev
+  
   * 適当にググって入れる。色々エラーメッセージ見たいのが出るが、言われたとおりやればインストールできるはず
   * source ~/.bash_profile
 * Rubyインストール
