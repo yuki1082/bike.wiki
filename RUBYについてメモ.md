@@ -32,6 +32,11 @@
   |:-----------:|:-----:|  
   |rvm use _version_|_version_をつかう|
   |rvm --default _version_|_versionをdefaultに設定|
+　|rvm gemset list | gemsetリストを取得|
+  |rvm gemset create _gemset_ | _gemset_を作る|
+  |rvm gemset use _gemset_ | _gemset_を利用する|
+  |rvm _version_@_gemset_ | _version_の_gemset_を使用する|
+  
    
 
 * Railsインストール   
