@@ -31,7 +31,7 @@
   |RVMコマンド|操作  |  
   |:-----------:|:-----:|  
   |rvm use _version_|_version_をつかう|
-  |rvm --default _version_|_versionをdefaultに設定|
+  |rvm --default _version_ | _versionをdefaultに設定|
 　|rvm gemset list | gemsetリストを取得|
   |rvm gemset create _gemset_ | _gemset_を作る|
   |rvm gemset use _gemset_ | _gemset_を利用する|
