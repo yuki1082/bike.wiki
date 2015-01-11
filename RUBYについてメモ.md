@@ -7,9 +7,11 @@
   
   * 適当にググって入れる。色々エラーメッセージ見たいのが出るが、言われたとおりやればインストールできるはず
   * bashrcに下記を書いて、sourceする  
+    ```bash
     if [[ -s $HOME/.rvm/scripts/rvm ]]; then  
     source $HOME/.rvm/scripts/rvm  
     fi  
+    ```
 * Rubyインストール
 　* rvm list knownでインストール可能なバージョンを調べる
 　* rvm install 1.9.3とか
