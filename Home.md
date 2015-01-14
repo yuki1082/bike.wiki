@@ -15,6 +15,7 @@
 * http://qiita.com/gaaamii/items/27d27fb7685b39744416 →画像uploadについて
 * http://s3pw.com/qrefy/ ->jquery参考
 * http://s3pw.com/milestoner/2014/05/how-to-create-photoll/#h2_7
+* http://qiita.com/kidachi_/items/ebdb4b29336955903029
 ## Routing(モデル名をmemberとした場合)
 <table>
     <tr>
