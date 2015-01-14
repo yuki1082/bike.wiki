@@ -13,6 +13,7 @@
 * http://www.atmarkit.co.jp/ait/subtop/coding/rails/
 * http://ruby.studio-kingdom.com/rails/guides/association_basics
 * http://qiita.com/gaaamii/items/27d27fb7685b39744416 →画像uploadについて
+* http://s3pw.com/qrefy/ ->jquery参考
 ## Routing(モデル名をmemberとした場合)
 <table>
     <tr>
