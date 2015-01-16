@@ -16,6 +16,7 @@
 * http://s3pw.com/qrefy/ ->jquery参考
 * http://s3pw.com/milestoner/2014/05/how-to-create-photoll/#h2_7
 * http://qiita.com/kidachi_/items/ebdb4b29336955903029
+* http://qiita.com/itkrt2y/items/73d2df2c1b4c366604e6
 ## Routing(モデル名をmemberとした場合)
 <table>
     <tr>
